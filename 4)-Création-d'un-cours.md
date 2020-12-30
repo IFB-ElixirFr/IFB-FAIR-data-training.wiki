@@ -6,6 +6,7 @@ Les cours sont stockés dans le dossier `_cours`. Vous pouvez ajouter un cours d
 title: "Titre du cours 1"
 numeroCours: 1
 numeroSession: 1
+description: "Une courte description du cours"
 temps: 40 minutes
 
 formateurs : 
