@@ -82,7 +82,7 @@ Les formateurs peuvent être nommés de deux façons :
 
 Par exemple, si nous regardons la ficher de John Doe (stocké dans le dossier `_formateurs` : 
 
-``` markdown
+``` Markdown
 --- 
 shortName: johnDoe
 firstName: John 
