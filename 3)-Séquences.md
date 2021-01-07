@@ -83,6 +83,8 @@ Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Ve
 title: "Titre du cours 1"
 numeroCours: 1
 numeroSession: 1
+numeroEdition:
+    - 1
 description: "Une courte description du cours"
 temps: 40 minutes
 
