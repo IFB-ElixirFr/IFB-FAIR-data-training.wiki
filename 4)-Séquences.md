@@ -4,10 +4,11 @@ Les séquences est un nom générique pour désigner les cours, les TPs, les cou
 
 ## Partie YAML 
 
-Indications suppléen
+Indications supplémentaires: 
+
 - `type` peut prendre 3 choix traiter automatiquement : cours, tp ou autre. 
 - `temps`: Il en faut pas oublier de mettre l'unité. 
-- formateur : liste des `shortName` des formateurs. Ainsi, la séquence sera automatiquement ajouter à la liste des séquences du formateur (comme par exemple martinDupond ci-dessous). Il est possible de mettre directement Prénom Nom mais dans ce cas, il n'y aura pas d'association automatique avec la fiche du formateur (comme par exemple pour John Doe). 
+- `formateur` : liste des `shortName` des formateurs. Ainsi, la séquence sera automatiquement ajouter à la liste des séquences du formateur (comme par exemple martinDupond ci-dessous). Il est possible de mettre directement Prénom Nom mais dans ce cas, il n'y aura pas d'association automatique avec la fiche du formateur (comme par exemple pour John Doe). 
 
 ``` Markdown 
 ---
