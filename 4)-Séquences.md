@@ -54,7 +54,7 @@ En utilisant `johnDoe`, un lien vers la page du formateur est automatiquement g�
 
 ## Partie markdown
 
-Le contenu de la séquence. Il est possible de faire des inclusions spéciale dans cette zone (comme par exemple une image dans le répertoire de travail).
+Le contenu de la séquence. Il est possible de faire des inclusions spéciale dans cette zone (comme par exemple une image dans le répertoire de travail). Toutes les insertions spéciales sont décrites dans une page de ce wiki. 
 
 ``` Markdown 
 
