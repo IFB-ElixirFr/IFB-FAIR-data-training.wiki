@@ -4,11 +4,6 @@ Les séquences est un nom générique pour désigner les cours, les TPs, les cou
 
 ## Partie YAML 
 
-Indications supplémentaires: 
-
-- `type` peut prendre 3 choix traiter automatiquement : cours, tp ou autre. 
-- `temps`: Il en faut pas oublier de mettre l'unité. 
-- `formateur` : liste des `shortName` des formateurs. Ainsi, la séquence sera automatiquement ajouter à la liste des séquences du formateur (comme par exemple martinDupond ci-dessous). Il est possible de mettre directement Prénom Nom mais dans ce cas, il n'y aura pas d'association automatique avec la fiche du formateur (comme par exemple pour John Doe). 
 
 ``` Markdown 
 ---
@@ -24,6 +19,38 @@ formateurs :
  - John Doe
 ---
 ```
+
+### Indications supplémentaires 
+
+- `type` peut prendre 3 choix traiter automatiquement : cours, tp ou autre. 
+- `temps`: Il en faut pas oublier de mettre l'unité. 
+- `formateur` : 
+
+Les formateurs peuvent être nommés de deux façons : 
+- Par une chaine de caractère libre comme : `John Doe` ;
+- Par le nom court renseigné dans l'en-tête du fichier du formateur (vous pouvez créer de nouveau formateur comme décrit [ici]()) ;
+
+Par exemple, si nous regardons la ficher de John Doe (stocké dans le dossier `_formateurs` : 
+
+``` Markdown
+--- 
+shortName: johnDoe
+firstName: John 
+lastName: Doe
+position: Formateur
+localisation: "France"
+
+githubID: johnDoe
+mail: john.doe@mail.com
+ORCID: 0000-0000-0000-0000
+---
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus arcu augue, euismod ultricies ultricies ut, tempor nec diam. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris sodales et nunc pharetra elementum. Aenean ullamcorper aliquet erat vel mattis. Nullam sed ante vel ante porttitor auctor. Sed facilisis ante nec nunc euismod, ut convallis enim ornare. Proin vel malesuada mauris. Ut egestas lectus a consequat iaculis. In nec eros lobortis, cursus turpis scelerisque, tristique arcu. Proin orci sapien, sollicitudin viverra tellus eget, mollis cursus neque. Nulla pretium eget est vitae mollis. Vivamus tempus et erat eget luctus. Quisque pulvinar urna magna, non vehicula neque ultrices sit amet. Donec ac est sit amet ligula laoreet laoreet in sed nisi.
+
+```
+
+En utilisant `johnDoe`, un lien vers la page du formateur est automatiquement généré. Vous trouverez sur cette page, toutes les informations le concernant et tous les cours qu'il donne. 
+
 
 ## Partie markdown
 
